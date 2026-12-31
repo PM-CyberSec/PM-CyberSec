@@ -1,0 +1,279 @@
+{
+  "login": "PM-CyberSec",
+  "name_first": "Paula",
+  "name_last": "Maged",
+  "handle": "0xr1ck0m3nd3r",
+  "site": "https://pm-cybersec.github.io",
+  "email": "paulamagedcyber@gmail.com",
+  "roles": [
+    "SOC Analyst  /  Blue Team Operations",
+    "Detection Engineering  ·  MITRE ATT&CK",
+    "Incident Response  ·  NIST lifecycle",
+    "Security Automation  ·  SOAR playbooks"
+  ],
+  "meta": [
+    "BASED IN EGYPT",
+    "AR · EN · FR",
+    "CGPA 4.1 / 4.3"
+  ],
+  "status": "OPEN TO SOC / BLUE TEAM ROLES",
+  "hero_alt": "Paula Maged (0xr1ck0m3nd3r): SOC Analyst, Blue Team Operations, Detection Engineering and Incident Response",
+  "whoami": [
+    ["$", "whoami"],
+    [">", "Paula Maged (@0xr1ck0m3nd3r) — SOC Analyst · Blue Team Operations"],
+    ["$", "cat mission.txt"],
+    [">", "Build practical defenses: detect what matters, investigate the evidence, automate response."],
+    ["$", "echo $METHOD"],
+    [">", "Observe → Investigate → Correlate → Map → Respond → Document → Improve"],
+    ["$", "cat background.txt"],
+    [">", "B.Tech. Networking & Cybersecurity · SUTech · CGPA 4.1/4.3 · Class of 2028"],
+    [">", "IEEE Student Branch (Tech & R&D) · Blue Team Labs Online · TryHackMe"],
+    ["$", "cat ethics.txt"],
+    [">", "Research and tooling developed and tested only in controlled, authorized lab environments."],
+    ["$", "echo $LANGUAGES"],
+    [">", "Arabic (Native) · English (Professional) · French (Upper-Intermediate, DELF B2)"]
+  ],
+  "method": [
+    "OBSERVE",
+    "INVESTIGATE",
+    "CORRELATE",
+    "MAP",
+    "RESPOND",
+    "DOCUMENT",
+    "IMPROVE"
+  ],
+  "capabilities": [
+    {
+      "key": "detection",
+      "title": "DETECTION ENGINEERING",
+      "glyph": "detect",
+      "line1": "Map attacker behavior to observable telemetry and",
+      "line2": "ship ATT&CK-aligned detections tuned for real noise.",
+      "cols": [
+        ["LAYER", "DETECT"],
+        ["FRAMEWORK", "MITRE ATT&CK"],
+        ["TOOLS", "SIGMA · SPLUNK"]
+      ]
+    },
+    {
+      "key": "response",
+      "title": "INCIDENT RESPONSE",
+      "glyph": "respond",
+      "line1": "Triage, scope and contain with evidence first —",
+      "line2": "NIST lifecycle from first alert to documented lesson.",
+      "cols": [
+        ["LAYER", "RESPOND"],
+        ["FRAMEWORK", "NIST IR"],
+        ["TOOLS", "THEHIVE · CORTEX"]
+      ]
+    },
+    {
+      "key": "automation",
+      "title": "SECURITY AUTOMATION",
+      "glyph": "automate",
+      "line1": "Remove repetitive SOC work with playbooks that",
+      "line2": "enrich, decide and act across SIEM, EDR and NDR.",
+      "cols": [
+        ["LAYER", "AUTOMATE"],
+        ["FRAMEWORK", "SOAR PIPELINES"],
+        ["TOOLS", "PYTHON · FASTAPI"]
+      ]
+    },
+    {
+      "key": "forensics",
+      "title": "NETWORK FORENSICS",
+      "glyph": "forensics",
+      "line1": "Reconstruct adversary paths from packets and logs;",
+      "line2": "hunt C2 and exfiltration beyond signature matching.",
+      "cols": [
+        ["LAYER", "INVESTIGATE"],
+        ["FRAMEWORK", "CYBER KILL CHAIN"],
+        ["TOOLS", "SURICATA · ARKIME"]
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "key": "cybernest-soar",
+      "title": "CYBERNEST SOAR",
+      "glyph": "soar",
+      "badges": ["FLAGSHIP", "OPEN SOURCE"],
+      "desc": [
+        "AI-enhanced SOAR platform correlating SIEM, EDR and",
+        "NDR telemetry with automated response playbooks."
+      ],
+      "stack": ["Python", "FastAPI", "Docker", "Wazuh", "TheHive"],
+      "path": "CyberNest-SOAR/CyberNest-Soar",
+      "url": "https://github.com/CyberNest-SOAR/CyberNest-Soar",
+      "cta": "OPEN SOURCE",
+      "ping": true
+    },
+    {
+      "key": "network-forensics",
+      "title": "NETWORK FORENSICS",
+      "glyph": "network",
+      "badges": ["ML · PCAP"],
+      "desc": [
+        "Scikit-learn pipeline detecting C2 and data exfiltration",
+        "from flow duration and packet entropy features."
+      ],
+      "stack": ["Python", "Scikit-learn", "Pandas", "Suricata"],
+      "path": "PM-CyberSec/SUTech-courses-labs",
+      "url": "https://github.com/PM-CyberSec/SUTech-courses-labs/tree/DigitalForensics",
+      "cta": "REPO",
+      "ping": false
+    },
+    {
+      "key": "0xr-toolkits",
+      "title": "0xr-toolkits",
+      "glyph": "flask",
+      "badges": ["OFFLINE-FIRST", "ZERO DEPS"],
+      "desc": [
+        "Single-file HTML security tools: Offline Chef, networking",
+        "workbench, Labtronic 8085 trainer and parity simulator."
+      ],
+      "stack": ["HTML", "CSS", "JavaScript", "No Network"],
+      "path": "PM-CyberSec/0xr-toolkits",
+      "url": "https://github.com/PM-CyberSec/0xr-toolkits",
+      "cta": "VIEW",
+      "ping": true
+    },
+    {
+      "key": "autoconfiglab",
+      "title": "AUTOCONFIGLAB",
+      "glyph": "config",
+      "badges": ["NETWORK OPS"],
+      "desc": [
+        "Laravel + Ansible platform for guided Cisco IOS config",
+        "with conflict checks, rollback and audit logging."
+      ],
+      "stack": ["Laravel", "PHP", "Ansible", "MySQL"],
+      "path": "PM-CyberSec/SUTech-courses-labs",
+      "url": "https://github.com/PM-CyberSec/SUTech-courses-labs/tree/NetworkOperations",
+      "cta": "REPO",
+      "ping": false
+    },
+    {
+      "key": "inventory-vault",
+      "title": "INVENTORY VAULT",
+      "glyph": "lock",
+      "badges": ["WEB SECURITY"],
+      "desc": [
+        "Secured Laravel asset system built with defense in depth:",
+        "CSRF, SQLi, XSS and Bcrypt baked into the design."
+      ],
+      "stack": ["Laravel", "PHP", "MySQL", "Security"],
+      "path": "PM-CyberSec/SUTech-courses-labs",
+      "url": "https://github.com/PM-CyberSec/SUTech-courses-labs/tree/WebSecurity",
+      "cta": "REPO",
+      "ping": false
+    },
+    {
+      "key": "neonnet-cyberdeck",
+      "title": "NEONNET CYBERDECK",
+      "glyph": "terminal",
+      "badges": ["CRYPTO · TUI"],
+      "desc": [
+        "Zero-knowledge encrypted messenger with RSA-4096 +",
+        "AES-256-GCM, a TCP relay and a curses terminal UI."
+      ],
+      "stack": ["Python", "Cryptography", "TCP", "TUI"],
+      "path": "PM-CyberSec/SUTech-courses-labs",
+      "url": "https://github.com/PM-CyberSec/SUTech-courses-labs/tree/Linux%26Shell",
+      "cta": "REPO",
+      "ping": false
+    }
+  ],
+  "stack": [
+    {
+      "label": "SECURITY MONITORING",
+      "glyph": "eye",
+      "items": ["Wazuh", "Splunk", "Suricata", "Wireshark", "Arkime"]
+    },
+    {
+      "label": "ENDPOINT & EDR",
+      "glyph": "chip",
+      "items": ["Velociraptor", "Sysmon", "Volatility"]
+    },
+    {
+      "label": "INCIDENT RESPONSE",
+      "glyph": "respond",
+      "items": ["TheHive", "Cortex", "MISP"]
+    },
+    {
+      "label": "PROGRAMMING",
+      "glyph": "code",
+      "items": ["Python", "SQL", "Bash", "Java", "C++", "JavaScript", "PHP"]
+    },
+    {
+      "label": "INFRASTRUCTURE",
+      "glyph": "server",
+      "items": ["Docker", "Ansible", "Linux", "Active Directory"]
+    },
+    {
+      "label": "FRAMEWORKS",
+      "glyph": "layers",
+      "items": ["MITRE ATT&CK", "NIST IR", "Cyber Kill Chain"]
+    },
+    {
+      "label": "AI & ANALYTICS",
+      "glyph": "spark",
+      "items": ["Scikit-learn", "Pandas", "LLMs", "ML Pipelines"]
+    }
+  ],
+  "cases": [
+    {
+      "key": "ad-lateral-movement",
+      "title": "AD LATERAL MOVEMENT",
+      "glyph": "network",
+      "meta": "WINDOWS · 2026-09-10",
+      "badges": ["T1550.002", "T1558.003", "T1021.002"],
+      "desc": [
+        "Mapped Kerberoasting and Pass-the-Hash paths across",
+        "an AD lab; shipped Sigma, Splunk and Wazuh rules."
+      ],
+      "tools": ["BloodHound", "Wireshark", "Impacket", "Rubeus"],
+      "url": "https://pm-cybersec.github.io/investigations/active-directory-lateral-movement/",
+      "cta": "REPORT",
+      "ping": true
+    },
+    {
+      "key": "powershell-evasion",
+      "title": "POWERSHELL EVASION",
+      "glyph": "terminal",
+      "meta": "WINDOWS · 2026-09-14",
+      "badges": ["T1059.001", "T1562.001"],
+      "desc": [
+        "Investigated obfuscation and AMSI bypass tradecraft,",
+        "then built Sysmon and Event Viewer detection paths."
+      ],
+      "tools": ["Sysmon", "PowerShell", "MITRE ATT&CK"],
+      "url": "https://pm-cybersec.github.io/investigations/powershell-defense-evasion/",
+      "cta": "REPORT",
+      "ping": false
+    }
+  ],
+  "lab_note": {
+    "title": "BUILDING A SEGMENTED SOC LAB",
+    "glyph": "book",
+    "desc": "Designing an isolated, observable and reproducible lab for attack simulation, telemetry and detection.",
+    "tags": ["GNS3", "WAZUH", "SURICATA", "VELOCIRAPTOR", "FORTIOS 7.6"],
+    "url": "https://pm-cybersec.github.io/blog/soc-lab-env/",
+    "cta": "READ NOTE"
+  },
+  "timeline": [
+    ["2024", "B.Tech. Begins", "Networking & Cybersecurity · SUTech"],
+    ["2025", "IT Intern · AlDahra", "Security & network infrastructure"],
+    ["SEP 2025", "CyberNest SOAR", "Cybersecurity Team Lead · SOAR Architect"],
+    ["2026", "SOC & FortiGate Training", "Archon Vanguard · NTI-ITIDA"],
+    ["NOW", "Open to SOC Roles", "Blue Team · IR · Detection Engineering"]
+  ],
+  "socials": [
+    {"key": "github", "label": "GitHub", "url": "https://github.com/PM-CyberSec"},
+    {"key": "linkedin", "label": "LinkedIn", "url": "https://www.linkedin.com/in/paulamaged"},
+    {"key": "portfolio", "label": "Portfolio", "url": "https://pm-cybersec.github.io"},
+    {"key": "email", "label": "Email", "url": "mailto:paulamagedcyber@gmail.com"},
+    {"key": "resume", "label": "Résumé", "url": "https://pm-cybersec.github.io/Paula_Maged_CV.pdf"}
+  ],
+  "exclude_langs": ["Blade"]
+}
