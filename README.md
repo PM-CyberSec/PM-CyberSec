@@ -5,15 +5,15 @@
 -->
 
 <p align="center">
-  <a href="https://pm-cybersec.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/hero.svg?v=b8a420e93a"><source media="(prefers-color-scheme: light)" srcset="assets/light/hero.svg?v=3ea73f05bd"><img alt="Paula Maged (0xr1ck0m3nd3r): SOC Analyst, Blue Team Operations, Detection Engineering and Incident Response" src="assets/dark/hero.svg?v=b8a420e93a" width="100%"></picture></a>
+  <a href="https://pm-cybersec.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/hero.svg?v=e13db550e2"><source media="(prefers-color-scheme: light)" srcset="assets/light/hero.svg?v=92bae00e5a"><img alt="Paula Maged (0xr1ck0m3nd3r): SOC Analyst, Blue Team Operations, Detection Engineering and Incident Response" src="assets/dark/hero.svg?v=e13db550e2" width="100%"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/PM-CyberSec"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s-github.svg?v=f331e8ba2a"><source media="(prefers-color-scheme: light)" srcset="assets/light/s-github.svg?v=3fadcb6aa6"><img alt="GitHub" src="assets/dark/s-github.svg?v=f331e8ba2a" height="38"></picture></a>
-  <a href="https://www.linkedin.com/in/paulamaged"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s-linkedin.svg?v=4415a4106c"><source media="(prefers-color-scheme: light)" srcset="assets/light/s-linkedin.svg?v=93657c0550"><img alt="LinkedIn" src="assets/dark/s-linkedin.svg?v=4415a4106c" height="38"></picture></a>
-  <a href="https://pm-cybersec.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s-portfolio.svg?v=ba22efac30"><source media="(prefers-color-scheme: light)" srcset="assets/light/s-portfolio.svg?v=6f7adf2c16"><img alt="Portfolio" src="assets/dark/s-portfolio.svg?v=ba22efac30" height="38"></picture></a>
-  <a href="mailto:paulamagedcyber@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s-email.svg?v=160d7d1b8e"><source media="(prefers-color-scheme: light)" srcset="assets/light/s-email.svg?v=5230e5305a"><img alt="Email" src="assets/dark/s-email.svg?v=160d7d1b8e" height="38"></picture></a>
-  <a href="https://pm-cybersec.github.io/Paula_Maged_CV.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s-resume.svg?v=d7e187e5a7"><source media="(prefers-color-scheme: light)" srcset="assets/light/s-resume.svg?v=aa7c6cfeaf"><img alt="Résumé" src="assets/dark/s-resume.svg?v=d7e187e5a7" height="38"></picture></a>
+  <a href="https://github.com/PM-CyberSec"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s-github.svg?v=ac443db7ba"><source media="(prefers-color-scheme: light)" srcset="assets/light/s-github.svg?v=6cb2ff9fba"><img alt="GitHub" src="assets/dark/s-github.svg?v=ac443db7ba" height="38"></picture></a>
+  <a href="https://www.linkedin.com/in/paulamaged"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s-linkedin.svg?v=94bb1d0a45"><source media="(prefers-color-scheme: light)" srcset="assets/light/s-linkedin.svg?v=e072a8b87a"><img alt="LinkedIn" src="assets/dark/s-linkedin.svg?v=94bb1d0a45" height="38"></picture></a>
+  <a href="https://pm-cybersec.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s-portfolio.svg?v=587e3b92fe"><source media="(prefers-color-scheme: light)" srcset="assets/light/s-portfolio.svg?v=6ec69a232f"><img alt="Portfolio" src="assets/dark/s-portfolio.svg?v=587e3b92fe" height="38"></picture></a>
+  <a href="mailto:paulamagedcyber@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s-email.svg?v=badec9bf6e"><source media="(prefers-color-scheme: light)" srcset="assets/light/s-email.svg?v=a188344bfb"><img alt="Email" src="assets/dark/s-email.svg?v=badec9bf6e" height="38"></picture></a>
+  <a href="https://pm-cybersec.github.io/Paula_Maged_CV.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s-resume.svg?v=e4706d32b9"><source media="(prefers-color-scheme: light)" srcset="assets/light/s-resume.svg?v=7e004035a3"><img alt="Résumé" src="assets/dark/s-resume.svg?v=e4706d32b9" height="38"></picture></a>
 </p>
 
 <p align="center">
@@ -24,87 +24,87 @@
 <br/>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/whoami.svg?v=9127d43842"><source media="(prefers-color-scheme: light)" srcset="assets/light/whoami.svg?v=1fe1a6d817"><img alt="whoami terminal: Paula Maged (0xr1ck0m3nd3r), SOC Analyst, blue team operator and builder" src="assets/dark/whoami.svg?v=9127d43842" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/whoami.svg?v=fc3e7d11bf"><source media="(prefers-color-scheme: light)" srcset="assets/light/whoami.svg?v=bea7b4d36b"><img alt="whoami terminal: Paula Maged (0xr1ck0m3nd3r), SOC Analyst, blue team operator and builder" src="assets/dark/whoami.svg?v=fc3e7d11bf" width="100%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/method.svg?v=f51016fcc8"><source media="(prefers-color-scheme: light)" srcset="assets/light/method.svg?v=7bcc806214"><img alt="Method: OBSERVE → INVESTIGATE → CORRELATE → MAP → RESPOND → DOCUMENT → IMPROVE" src="assets/dark/method.svg?v=f51016fcc8" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/method.svg?v=fe3cf6eb53"><source media="(prefers-color-scheme: light)" srcset="assets/light/method.svg?v=d8fb59619b"><img alt="Method: OBSERVE → INVESTIGATE → CORRELATE → MAP → RESPOND → DOCUMENT → IMPROVE" src="assets/dark/method.svg?v=fe3cf6eb53" width="100%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/sec-profile.svg?v=ff9e5f3edc"><source media="(prefers-color-scheme: light)" srcset="assets/light/sec-profile.svg?v=8279a3760d"><img alt="01 Operating profile: how I approach defense" src="assets/dark/sec-profile.svg?v=ff9e5f3edc" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/sec-profile.svg?v=edb0eb5caf"><source media="(prefers-color-scheme: light)" srcset="assets/light/sec-profile.svg?v=e0a271d43e"><img alt="01 Operating profile: how I approach defense" src="assets/dark/sec-profile.svg?v=edb0eb5caf" width="100%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cap-detection.svg?v=1d490808ed"><source media="(prefers-color-scheme: light)" srcset="assets/light/cap-detection.svg?v=52bc418e48"><img alt="DETECTION ENGINEERING: Map attacker behavior to observable telemetry and ship ATT&amp;CK-aligned detections tuned for real noise." src="assets/dark/cap-detection.svg?v=1d490808ed" width="49%"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cap-response.svg?v=d4ac25990a"><source media="(prefers-color-scheme: light)" srcset="assets/light/cap-response.svg?v=1e560deaf2"><img alt="INCIDENT RESPONSE: Triage, scope and contain with evidence first — NIST lifecycle from first alert to documented lesson." src="assets/dark/cap-response.svg?v=d4ac25990a" width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cap-detection.svg?v=e589c0bb4a"><source media="(prefers-color-scheme: light)" srcset="assets/light/cap-detection.svg?v=1f92f144a7"><img alt="DETECTION ENGINEERING: Map attacker behavior to observable telemetry and ship ATT&amp;CK-aligned detections tuned for real noise." src="assets/dark/cap-detection.svg?v=e589c0bb4a" width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cap-response.svg?v=6079d2e60f"><source media="(prefers-color-scheme: light)" srcset="assets/light/cap-response.svg?v=72b5d4ff55"><img alt="INCIDENT RESPONSE: Triage, scope and contain with evidence first — NIST lifecycle from first alert to documented lesson." src="assets/dark/cap-response.svg?v=6079d2e60f" width="49%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cap-automation.svg?v=e287becc06"><source media="(prefers-color-scheme: light)" srcset="assets/light/cap-automation.svg?v=e209fc9861"><img alt="SECURITY AUTOMATION: Remove repetitive SOC work with playbooks that enrich, decide and act across SIEM, EDR and NDR." src="assets/dark/cap-automation.svg?v=e287becc06" width="49%"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cap-forensics.svg?v=76279200a1"><source media="(prefers-color-scheme: light)" srcset="assets/light/cap-forensics.svg?v=42873100c4"><img alt="NETWORK FORENSICS: Reconstruct adversary paths from packets and logs; hunt C2 and exfiltration beyond signature matching." src="assets/dark/cap-forensics.svg?v=76279200a1" width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cap-automation.svg?v=af571a99c6"><source media="(prefers-color-scheme: light)" srcset="assets/light/cap-automation.svg?v=410e63b5bb"><img alt="SECURITY AUTOMATION: Remove repetitive SOC work with playbooks that enrich, decide and act across SIEM, EDR and NDR." src="assets/dark/cap-automation.svg?v=af571a99c6" width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cap-forensics.svg?v=47605ab8c5"><source media="(prefers-color-scheme: light)" srcset="assets/light/cap-forensics.svg?v=2acace5fda"><img alt="NETWORK FORENSICS: Reconstruct adversary paths from packets and logs; hunt C2 and exfiltration beyond signature matching." src="assets/dark/cap-forensics.svg?v=47605ab8c5" width="49%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/sec-builds.svg?v=7f0dcdc814"><source media="(prefers-color-scheme: light)" srcset="assets/light/sec-builds.svg?v=9a7d6a3a2a"><img alt="02 Selected builds: shipped, open source and research" src="assets/dark/sec-builds.svg?v=7f0dcdc814" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/sec-builds.svg?v=71296e4a32"><source media="(prefers-color-scheme: light)" srcset="assets/light/sec-builds.svg?v=b9a532d0b6"><img alt="02 Selected builds: shipped, open source and research" src="assets/dark/sec-builds.svg?v=71296e4a32" width="100%"></picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/CyberNest-SOAR/CyberNest-Soar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/p-cybernest-soar.svg?v=a4beda2084"><source media="(prefers-color-scheme: light)" srcset="assets/light/p-cybernest-soar.svg?v=66f90dc50e"><img alt="CYBERNEST SOAR: AI-enhanced SOAR platform correlating SIEM, EDR and NDR telemetry with automated response playbooks." src="assets/dark/p-cybernest-soar.svg?v=a4beda2084" width="49%"></picture></a>
-  <a href="https://github.com/PM-CyberSec/SUTech-courses-labs/tree/DigitalForensics"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/p-network-forensics.svg?v=7f26f8ec02"><source media="(prefers-color-scheme: light)" srcset="assets/light/p-network-forensics.svg?v=3e63984c28"><img alt="NETWORK FORENSICS: Scikit-learn pipeline detecting C2 and data exfiltration from flow duration and packet entropy features." src="assets/dark/p-network-forensics.svg?v=7f26f8ec02" width="49%"></picture></a>
+  <a href="https://github.com/CyberNest-SOAR/CyberNest-Soar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/p-cybernest-soar.svg?v=8fbce92a64"><source media="(prefers-color-scheme: light)" srcset="assets/light/p-cybernest-soar.svg?v=c42eb956ed"><img alt="CYBERNEST SOAR: AI-enhanced SOAR platform correlating SIEM, EDR and NDR telemetry with automated response playbooks." src="assets/dark/p-cybernest-soar.svg?v=8fbce92a64" width="49%"></picture></a>
+  <a href="https://github.com/PM-CyberSec/SUTech-courses-labs/tree/DigitalForensics"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/p-network-forensics.svg?v=92641437c7"><source media="(prefers-color-scheme: light)" srcset="assets/light/p-network-forensics.svg?v=d3c107ce13"><img alt="NETWORK FORENSICS: Scikit-learn pipeline detecting C2 and data exfiltration from flow duration and packet entropy features." src="assets/dark/p-network-forensics.svg?v=92641437c7" width="49%"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/PM-CyberSec/0xr-toolkits"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/p-0xr-toolkits.svg?v=58bef49636"><source media="(prefers-color-scheme: light)" srcset="assets/light/p-0xr-toolkits.svg?v=de0b7dda07"><img alt="0xr-toolkits: Single-file HTML security tools: Offline Chef, networking workbench, Labtronic 8085 trainer and parity simulator." src="assets/dark/p-0xr-toolkits.svg?v=58bef49636" width="49%"></picture></a>
-  <a href="https://github.com/PM-CyberSec/SUTech-courses-labs/tree/NetworkOperations"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/p-autoconfiglab.svg?v=e94ad248f1"><source media="(prefers-color-scheme: light)" srcset="assets/light/p-autoconfiglab.svg?v=4b9bb2d7bf"><img alt="AUTOCONFIGLAB: Laravel + Ansible platform for guided Cisco IOS config with conflict checks, rollback and audit logging." src="assets/dark/p-autoconfiglab.svg?v=e94ad248f1" width="49%"></picture></a>
+  <a href="https://github.com/PM-CyberSec/0xr-toolkits"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/p-0xr-toolkits.svg?v=c29e016bba"><source media="(prefers-color-scheme: light)" srcset="assets/light/p-0xr-toolkits.svg?v=62b09f9f61"><img alt="0xr-toolkits: Single-file HTML security tools: Offline Chef, networking workbench, Labtronic 8085 trainer and parity simulator." src="assets/dark/p-0xr-toolkits.svg?v=c29e016bba" width="49%"></picture></a>
+  <a href="https://github.com/PM-CyberSec/SUTech-courses-labs/tree/NetworkOperations"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/p-autoconfiglab.svg?v=4fc7b9ca14"><source media="(prefers-color-scheme: light)" srcset="assets/light/p-autoconfiglab.svg?v=5b3cb8a2bc"><img alt="AUTOCONFIGLAB: Laravel + Ansible platform for guided Cisco IOS config with conflict checks, rollback and audit logging." src="assets/dark/p-autoconfiglab.svg?v=4fc7b9ca14" width="49%"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/PM-CyberSec/SUTech-courses-labs/tree/WebSecurity"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/p-inventory-vault.svg?v=2b5fe6c393"><source media="(prefers-color-scheme: light)" srcset="assets/light/p-inventory-vault.svg?v=8bc9335080"><img alt="INVENTORY VAULT: Secured Laravel asset system built with defense in depth: CSRF, SQLi, XSS and Bcrypt baked into the design." src="assets/dark/p-inventory-vault.svg?v=2b5fe6c393" width="49%"></picture></a>
-  <a href="https://github.com/PM-CyberSec/SUTech-courses-labs/tree/Linux%26Shell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/p-neonnet-cyberdeck.svg?v=392d4b8196"><source media="(prefers-color-scheme: light)" srcset="assets/light/p-neonnet-cyberdeck.svg?v=d273b7981f"><img alt="NEONNET CYBERDECK: Zero-knowledge encrypted messenger with RSA-4096 + AES-256-GCM, a TCP relay and a curses terminal UI." src="assets/dark/p-neonnet-cyberdeck.svg?v=392d4b8196" width="49%"></picture></a>
+  <a href="https://github.com/PM-CyberSec/SUTech-courses-labs/tree/WebSecurity"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/p-inventory-vault.svg?v=fa3a902371"><source media="(prefers-color-scheme: light)" srcset="assets/light/p-inventory-vault.svg?v=913f6c9e96"><img alt="INVENTORY VAULT: Secured Laravel asset system built with defense in depth: CSRF, SQLi, XSS and Bcrypt baked into the design." src="assets/dark/p-inventory-vault.svg?v=fa3a902371" width="49%"></picture></a>
+  <a href="https://github.com/PM-CyberSec/SUTech-courses-labs/tree/Linux%26Shell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/p-neonnet-cyberdeck.svg?v=ffe090162d"><source media="(prefers-color-scheme: light)" srcset="assets/light/p-neonnet-cyberdeck.svg?v=5f194eef59"><img alt="NEONNET CYBERDECK: Zero-knowledge encrypted messenger with RSA-4096 + AES-256-GCM, a TCP relay and a curses terminal UI." src="assets/dark/p-neonnet-cyberdeck.svg?v=ffe090162d" width="49%"></picture></a>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/sec-arsenal.svg?v=c82b5206c6"><source media="(prefers-color-scheme: light)" srcset="assets/light/sec-arsenal.svg?v=fc33333ced"><img alt="03 Arsenal: tools I work with" src="assets/dark/sec-arsenal.svg?v=c82b5206c6" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/sec-arsenal.svg?v=a40c9f7a36"><source media="(prefers-color-scheme: light)" srcset="assets/light/sec-arsenal.svg?v=d1fb45fc99"><img alt="03 Arsenal: tools I work with" src="assets/dark/sec-arsenal.svg?v=a40c9f7a36" width="100%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack.svg?v=2d0b508174"><source media="(prefers-color-scheme: light)" srcset="assets/light/stack.svg?v=8d6c210069"><img alt="Arsenal: Wazuh, Splunk, Suricata, Wireshark, Arkime, Velociraptor, Sysmon, Volatility, TheHive, Cortex, MISP, Python, SQL, Bash, Java, C++, JavaScript, PHP, Docker, Ansible, Linux, Active Directory, MITRE ATT&amp;CK, NIST IR, Cyber Kill Chain, Scikit-learn, Pandas, LLMs and ML pipelines" src="assets/dark/stack.svg?v=2d0b508174" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack.svg?v=f61a8c1758"><source media="(prefers-color-scheme: light)" srcset="assets/light/stack.svg?v=fa365f0203"><img alt="Arsenal: Wazuh, Splunk, Suricata, Wireshark, Arkime, Velociraptor, Sysmon, Volatility, TheHive, Cortex, MISP, Python, SQL, Bash, Java, C++, JavaScript, PHP, Docker, Ansible, Linux, Active Directory, MITRE ATT&amp;CK, NIST IR, Cyber Kill Chain, Scikit-learn, Pandas, LLMs and ML pipelines" src="assets/dark/stack.svg?v=f61a8c1758" width="100%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/sec-evidence.svg?v=5d9ecc694d"><source media="(prefers-color-scheme: light)" srcset="assets/light/sec-evidence.svg?v=e03b61c73b"><img alt="04 Evidence room: investigations, detections and lab notes" src="assets/dark/sec-evidence.svg?v=5d9ecc694d" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/sec-evidence.svg?v=3c3672da1e"><source media="(prefers-color-scheme: light)" srcset="assets/light/sec-evidence.svg?v=5229f4beee"><img alt="04 Evidence room: investigations, detections and lab notes" src="assets/dark/sec-evidence.svg?v=3c3672da1e" width="100%"></picture>
 </p>
 
 <p align="center">
-  <a href="https://pm-cybersec.github.io/investigations/active-directory-lateral-movement/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/case-ad-lateral-movement.svg?v=79fcfed3f8"><source media="(prefers-color-scheme: light)" srcset="assets/light/case-ad-lateral-movement.svg?v=f39df57322"><img alt="AD LATERAL MOVEMENT: Mapped Kerberoasting and Pass-the-Hash paths across an AD lab; shipped Sigma, Splunk and Wazuh rules." src="assets/dark/case-ad-lateral-movement.svg?v=79fcfed3f8" width="49%"></picture></a>
-  <a href="https://pm-cybersec.github.io/investigations/powershell-defense-evasion/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/case-powershell-evasion.svg?v=8f93fbdc15"><source media="(prefers-color-scheme: light)" srcset="assets/light/case-powershell-evasion.svg?v=ea6d0a4274"><img alt="POWERSHELL EVASION: Investigated obfuscation and AMSI bypass tradecraft, then built Sysmon and Event Viewer detection paths." src="assets/dark/case-powershell-evasion.svg?v=8f93fbdc15" width="49%"></picture></a>
+  <a href="https://pm-cybersec.github.io/investigations/active-directory-lateral-movement/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/case-ad-lateral-movement.svg?v=87d23d82f0"><source media="(prefers-color-scheme: light)" srcset="assets/light/case-ad-lateral-movement.svg?v=4ff7d8e640"><img alt="AD LATERAL MOVEMENT: Mapped Kerberoasting and Pass-the-Hash paths across an AD lab; shipped Sigma, Splunk and Wazuh rules." src="assets/dark/case-ad-lateral-movement.svg?v=87d23d82f0" width="49%"></picture></a>
+  <a href="https://pm-cybersec.github.io/investigations/powershell-defense-evasion/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/case-powershell-evasion.svg?v=3634317b4c"><source media="(prefers-color-scheme: light)" srcset="assets/light/case-powershell-evasion.svg?v=93e6f121c0"><img alt="POWERSHELL EVASION: Investigated obfuscation and AMSI bypass tradecraft, then built Sysmon and Event Viewer detection paths." src="assets/dark/case-powershell-evasion.svg?v=3634317b4c" width="49%"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://pm-cybersec.github.io/blog/soc-lab-env/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/lab-note.svg?v=3312f57483"><source media="(prefers-color-scheme: light)" srcset="assets/light/lab-note.svg?v=dbcaccde89"><img alt="BUILDING A SEGMENTED SOC LAB: Designing an isolated, observable and reproducible lab for attack simulation, telemetry and detection." src="assets/dark/lab-note.svg?v=3312f57483" width="100%"></picture></a>
+  <a href="https://pm-cybersec.github.io/blog/soc-lab-env/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/lab-note.svg?v=c8c08e9882"><source media="(prefers-color-scheme: light)" srcset="assets/light/lab-note.svg?v=44d3f405f5"><img alt="BUILDING A SEGMENTED SOC LAB: Designing an isolated, observable and reproducible lab for attack simulation, telemetry and detection." src="assets/dark/lab-note.svg?v=c8c08e9882" width="100%"></picture></a>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/sec-telemetry.svg?v=42f47d65ec"><source media="(prefers-color-scheme: light)" srcset="assets/light/sec-telemetry.svg?v=d04e29f067"><img alt="05 Telemetry: live from GitHub" src="assets/dark/sec-telemetry.svg?v=42f47d65ec" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/sec-telemetry.svg?v=a48aec1618"><source media="(prefers-color-scheme: light)" srcset="assets/light/sec-telemetry.svg?v=6659d29270"><img alt="05 Telemetry: live from GitHub" src="assets/dark/sec-telemetry.svg?v=a48aec1618" width="100%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/telemetry.svg?v=04f37dc635"><source media="(prefers-color-scheme: light)" srcset="assets/light/telemetry.svg?v=e0cc582237"><img alt="Live GitHub telemetry: contributions, active days, public repositories, languages and contribution heatmap" src="assets/dark/telemetry.svg?v=04f37dc635" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/telemetry.svg?v=8e31c04289"><source media="(prefers-color-scheme: light)" srcset="assets/light/telemetry.svg?v=f9e9ff194a"><img alt="Live GitHub telemetry: contributions, active days, public repositories, languages and contribution heatmap" src="assets/dark/telemetry.svg?v=8e31c04289" width="100%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/sec-trajectory.svg?v=8823f390c0"><source media="(prefers-color-scheme: light)" srcset="assets/light/sec-trajectory.svg?v=bd863b6caa"><img alt="06 Trajectory: education, experience and milestones" src="assets/dark/sec-trajectory.svg?v=8823f390c0" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/sec-trajectory.svg?v=fb2091b8ee"><source media="(prefers-color-scheme: light)" srcset="assets/light/sec-trajectory.svg?v=eb6772871b"><img alt="06 Trajectory: education, experience and milestones" src="assets/dark/sec-trajectory.svg?v=fb2091b8ee" width="100%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/timeline.svg?v=cbb4af878a"><source media="(prefers-color-scheme: light)" srcset="assets/light/timeline.svg?v=7a4d1724fa"><img alt="Timeline: 2024 B.Tech. Begins — Networking &amp; Cybersecurity · SUTech; 2025 IT Intern · AlDahra — Security &amp; network infrastructure; SEP 2025 CyberNest SOAR — Cybersecurity Team Lead · SOAR Architect; 2026 SOC &amp; FortiGate Training — Archon Vanguard · NTI-ITIDA; NOW Open to SOC Roles — Blue Team · IR · Detection Engineering" src="assets/dark/timeline.svg?v=cbb4af878a" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/timeline.svg?v=991a5fea0d"><source media="(prefers-color-scheme: light)" srcset="assets/light/timeline.svg?v=11fe3f921d"><img alt="Timeline: 2024 B.Tech. Begins — Networking &amp; Cybersecurity · SUTech; 2025 IT Intern · AlDahra — Security &amp; network infrastructure; SEP 2025 CyberNest SOAR — Cybersecurity Team Lead · SOAR Architect; 2026 SOC &amp; FortiGate Training — Archon Vanguard · NTI-ITIDA; NOW Open to SOC Roles — Blue Team · IR · Detection Engineering" src="assets/dark/timeline.svg?v=991a5fea0d" width="100%"></picture>
 </p>
 
 <br/>
 
 <p align="center">
-  <a href="mailto:paulamagedcyber@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/footer.svg?v=51bde59d63"><source media="(prefers-color-scheme: light)" srcset="assets/light/footer.svg?v=c173932bff"><img alt="Follow the evidence. Let&#x27;s talk." src="assets/dark/footer.svg?v=51bde59d63" width="100%"></picture></a>
+  <a href="mailto:paulamagedcyber@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/footer.svg?v=c336b27374"><source media="(prefers-color-scheme: light)" srcset="assets/light/footer.svg?v=0ba203adb9"><img alt="Follow the evidence. Let&#x27;s talk." src="assets/dark/footer.svg?v=c336b27374" width="100%"></picture></a>
 </p>
 
 <p align="center">
